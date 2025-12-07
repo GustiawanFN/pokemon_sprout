@@ -11,8 +11,22 @@ A new **Flutter** project to explore Pokémon data, with a **responsive design**
 * Display list of Pokémon.
 * Show Pokémon detail.
 * Display Habitat of Pokémon.
+* Play Pokémon sound cries.
 * **Responsive layout** (portrait & landscape).
 * **Animated stats bars** in Pokémon detail page.
+
+---
+
+## 🖼️ Screenshots
+
+| Habitat View | List View | Pokemon Detail 1 | Pokemon Detail 2 |
+| :---: | :---: | :---: | :---: |
+| ![Pokemon Habitat Screen](screenshots/7.png) | ![Pokemon List Screen](screenshots/6.png) | ![Pokemon Detail 1](screenshots/1.png) | ![Pokemon Detail 2](screenshots/2.png) |
+
+| Pokemon Detail 3 | Pokemon Detail 4 | Pokemon Detail 5 |
+| :---: | :---: | :---: |
+| ![Pokemon Detail 3](screenshots/3.png) | ![Pokemon Detail 4](screenshots/4.png) | ![Pokemon Detail 5](screenshots/5.png) |
+
 
 ---
 
@@ -39,6 +53,8 @@ A new **Flutter** project to explore Pokémon data, with a **responsive design**
     # OR
     flutter run -t lib/main_prod.dart # For Production build
     ```
+    
+---
 
 ### 💻 VS Code Debug Configuration
 
@@ -62,3 +78,5 @@ Create the `.vscode/launch.json` file if it doesn't exist, and paste the followi
         }
     ]
 }
+
+```
